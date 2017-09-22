@@ -1,5 +1,3 @@
-### Program Overview
-
 ### Program Objectives
 
 ### Development Tools
