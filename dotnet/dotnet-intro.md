@@ -1,7 +1,7 @@
 ### Building your first app.
 
 In this section, we'll describe how to start your first app using Rider.
-By default, Rider puts your projects in the `~/RiderProjects` directory. 
+By default, Rider puts your projects in the `~/RiderProjects/` directory. 
 
 <details>
   <summary>Run Rider</summary>
