@@ -4,12 +4,16 @@ In this section, we'll describe how to start your first RESTful app using Rider.
 
 <details>
   <summary>Run Rider</summary>
-  <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png" />
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png" />
+  </a>
 </details>
 
 <details>
   <summary>Click New Solution and choose ASP.NET Core Web API</summary>
-  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png"><img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png" /></a>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png" />
+  </a>
 </details>
 
 #### 
