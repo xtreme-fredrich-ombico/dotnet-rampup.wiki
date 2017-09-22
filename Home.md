@@ -8,8 +8,9 @@
 [[dotnet cli|dotnet-cli]]  
 
 ### The Cloud Native App
-Creating a RESTful API  
-Adding a persistence layer  
+[[Intro|dotnet-intro]]
+[[Creating a RESTful API|dotnet-rest-api]]  
+[[Adding a persistence layer|dotnet-persistence]]  
 
 ### Continuous Integration / Deployment
 Build with tests and deploy  
