@@ -25,7 +25,7 @@ Set the **Solution Name** to `NotesApp` and click **Create**.
 
 
 <details>
-  <summary>Let's take a look at the generated files in the solution explorer</summary>
+  <summary>Let's take a look at the generated project in the solution explorer</summary>
   <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-solution-explorer.png">
     <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-solution-explorer.png" />
   </a>
