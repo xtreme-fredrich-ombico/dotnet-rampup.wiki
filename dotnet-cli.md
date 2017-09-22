@@ -15,3 +15,6 @@ or link to it:
 ```
 ln -s /usr/local/share/dotnet/dotnet /usr/local/bin
 ```
+
+#### References
+[dotnet on mac: "-bash: dotnet: command not found"](https://github.com/dotnet/cli/issues/4357)
