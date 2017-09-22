@@ -5,10 +5,10 @@ By default, Rider puts your projects in the `~/RiderProjects` directory.
 
 <details>
   <summary>Run Rider</summary>
-  <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/images/dotnet/rider-welcome.png" />
+  <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png" />
 </details>
 
 <details>
   <summary>Click New Solution and choose ASP .NET Core Web API</summary>
-  <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/images/dotnet/rider-welcome.png" />
+  <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png" />
 </details>
