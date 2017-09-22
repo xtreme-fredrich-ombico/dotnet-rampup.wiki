@@ -8,7 +8,7 @@ In this section, we'll describe how to start your first app using Rider. We'll b
 </details>
 
 <details>
-  <summary>Click New Solution and choose ASP .NET Core Web API</summary>
+  <summary>Click New Solution and choose ASP.NET Core Web API</summary>
   <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png" />
 </details>
 
