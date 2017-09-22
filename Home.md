@@ -1,0 +1,38 @@
+### Program Overview
+
+### Program Objectives
+
+### Development Tools
+IntelliJ Rider  
+dotnet cli  
+
+### The Cloud Native App
+Creating a RESTful API  
+Adding a persistence layer  
+
+### Continuous Integration / Deployment
+Build with tests and deploy  
+Configuring environment variables  
+Writing a smoke test  
+Adding the smoke test to the pipeline  
+Blue-Green Deployment  
+Promoting to higher environments  
+
+### Steeltoe
+Introduction  
+Configuration  
+Configuration Server  
+Service Discovery  
+Service Connectors
+- MySQL
+- Postgres
+- RabbitMQ
+- Redis
+- OAuth
+
+Security  
+- OAuth
+- JWT
+- Redis
+
+Circuit Breaker  
