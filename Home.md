@@ -4,8 +4,8 @@
 [The Twelve-Factor App](https://12factor.net/)
 
 ### Development Tools
-[[IntelliJ Rider|Intellij-Rider]]  
-[[dotnet cli|dotnet-cli]]  
+[[IntelliJ Rider|devtools-Intellij-Rider]]  
+[[dotnet cli|devtools-dotnet-cli]]  
 
 ### The Cloud Native App
 [[Intro|dotnet-intro]]  
