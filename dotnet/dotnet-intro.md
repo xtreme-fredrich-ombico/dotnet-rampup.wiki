@@ -1,6 +1,6 @@
-### Building your first app.
+### Building your first RESTful app
 
-In this section, we'll describe how to start your first app using Rider. We'll be building a Notes app where a multiple users can add notes.
+In this section, we'll describe how to start your first RESTful app using Rider. We'll be building a Notes app where a multiple users can add and retrieve notes.
 
 <details>
   <summary>Run Rider</summary>
