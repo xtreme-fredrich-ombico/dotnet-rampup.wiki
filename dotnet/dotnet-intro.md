@@ -12,4 +12,7 @@ In this section, we'll describe how to start your first app using Rider. We'll b
   <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png" />
 </details>
 
-Our app will be named `NotesApp`. By default, Rider puts your projects in the `~/RiderProjects/` directory. 
+#### 
+As you can see in the **Project Structure** section, Rider by default puts your projects in the `~/RiderProjects/` directory.   
+
+Set the **Solution Name** to `NotesApp` and click **Create**. 
