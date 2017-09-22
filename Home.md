@@ -1,10 +1,8 @@
 ### Program Overview
 
-### Program Objectives
-
 ### Development Tools
-IntelliJ Rider  
-dotnet cli  
+[[IntelliJ Rider|Intellij-Rider]]  
+[[dotnet cli|dotnet-cli]]  
 
 ### The Cloud Native App
 Creating a RESTful API  
