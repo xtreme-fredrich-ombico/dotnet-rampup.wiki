@@ -47,4 +47,4 @@ The `appsettings.json` file is the default configuration file for the project. `
 
 **Git tag:** `dotnet-rest-api-start`
 
-**Up next:** [[Creating a RESTful API|Creating-a-RESTful-API]]  
+**Up next:** [[Creating a RESTful API]]  
