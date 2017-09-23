@@ -2,4 +2,4 @@ Intellij provides an IDE for .NET Core development called Rider. Rider is curren
 
 The EAP version is required because only this version supports the test framework, xUnit, in .NET Core 2.0 projects.
 
-**Up next:** [[Building your first app]]  
+**Up next:** [[Deploy Concourse]]  
