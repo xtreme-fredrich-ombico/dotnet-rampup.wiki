@@ -1,4 +1,4 @@
-In this section, you'll install Concourse, a Continuous Integration tool, into your local machine
+In this section, you'll install Concourse, a Continuous Integration tool, into your local machine.
 
 First, install [VirtualBox](https://www.virtualbox.org/wiki/Downloads), to manage the VM.
 
