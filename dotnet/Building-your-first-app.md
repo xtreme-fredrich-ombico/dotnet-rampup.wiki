@@ -1,7 +1,7 @@
 In this section, we'll describe how to start your first app using Rider. We'll be building a Notes RESTful API where a multiple users can add and retrieve notes.
 
 <details>
-  <summary>Run Rider</summary>
+  <summary>Run <b>Rider EAP</b></summary>
   <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png">
     <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png" />
   </a>
@@ -10,7 +10,7 @@ In this section, we'll describe how to start your first app using Rider. We'll b
 ####
 
 <details>
-  <summary>Click New Solution and choose ASP.NET Core Web API</summary>
+  <summary>Click <b>New Solution</b> and choose <b>ASP.NET Core Web API</b></summary>
   <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png">
     <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-new-project.png" />
   </a>
@@ -19,11 +19,11 @@ In this section, we'll describe how to start your first app using Rider. We'll b
 #### 
 As you can see in the **Project Structure** section, Rider by default puts your projects in the `~/RiderProjects/` directory.   
 
-Set the **Solution Name** to `NotesApp` and click **Create**. 
+Set the **Solution name** to `NotesApp` and click **Create**. 
 
 
 <details>
-  <summary>Let's take a look at the generated project in the solution explorer</summary>
+  <summary>Let's take a look at the generated project in the <b>Solution Explorer</b></summary>
   <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-solution-explorer.png">
     <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-solution-explorer.png" />
   </a>
