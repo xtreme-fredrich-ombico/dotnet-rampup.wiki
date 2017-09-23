@@ -1,3 +1,3 @@
-### Development tools
-[[dotnet sdk and cli|devtools-dotnet-sdk-and-cli]]  
-[[IntelliJ Rider|devtools-Intellij-Rider]]  
+### Development Tools
+[[.NET SDK and dotnet cli|.NET-SDK-and-dotnet-cli]]  
+[[IntelliJ Rider|Intellij-Rider]]  
