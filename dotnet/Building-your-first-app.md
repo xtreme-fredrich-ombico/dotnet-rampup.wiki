@@ -45,6 +45,6 @@ The `appsettings.json` file is the default configuration file for the project. `
 
 `Program.cs` contains the Main program, which runs a web server built with our `Startup` class. `Startup.cs` is where we'll define a lot of the setup for our db, and various Cloud Foundry plugins.
 
-**GitHub tag:** `dotnet-rest-api-start`
+**Git tag:** `dotnet-rest-api-start`
 
 **Up next:** [[Creating a RESTful API|Creating-a-RESTful-API]]  
