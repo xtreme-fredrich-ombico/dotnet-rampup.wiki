@@ -6,7 +6,7 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[.NET SDK and dotnet cli]]  
 [[IntelliJ Rider]]  
 
-### The Cloud Native App
+### A .NET Core App
 [[Building your first app]]  
 [[Creating a RESTful API]]  
 [[Adding a persistence layer]]  
