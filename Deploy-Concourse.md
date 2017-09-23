@@ -8,9 +8,10 @@ chmod +x ~/Downloads/bosh-cli-*
 sudo mv ~/Downloads/bosh-cli-* /usr/local/bin/bosh
 ```
 
-Then, download the Concourse Lite deployment manifest, `concourse-lite.yml`, from the latest [Concourse release](https://github.com/concourse/concourse/releases/latest). In the directory where you downloaded the file, run:
+Then, download the Concourse Lite deployment manifest, `concourse-lite.yml`, from the latest [Concourse release](https://github.com/concourse/concourse/releases/latest). Then run
 ```
-bosh create-env concourse-lite.yml
+mv ~/Downloads/concourse-lite.yml ~
+bosh create-env ~/concourse-lite.yml
 ```
 
 The Concourse web server will be running at http://192.168.100.4:8080.
