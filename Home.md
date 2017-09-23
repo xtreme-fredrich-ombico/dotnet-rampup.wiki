@@ -1,16 +1,15 @@
-### Program Overview
+This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration. 
 
-### Other Resources
-[The Twelve-Factor App](https://12factor.net/)
+[[How to read this wiki]]
 
 ### Development Tools
-[[.NET SDK and dotnet cli|.NET-SDK-and-dotnet-cli]]  
-[[IntelliJ Rider|Intellij-Rider]]  
+[[.NET SDK and dotnet cli]]  
+[[IntelliJ Rider]]  
 
 ### The Cloud Native App
-[[Building your first app|Building-your-first-app]]  
-[[Creating a RESTful API|Creating-a-RESTful-API]]  
-[[Adding a persistence layer|Adding-a-persistence-layer]]  
+[[Building your first app]]  
+[[Creating a RESTful API]]  
+[[Adding a persistence layer]]  
 
 ### Continuous Integration / Deployment
 Build with tests and deploy  
@@ -38,3 +37,7 @@ Security
 - Redis
 
 Circuit Breaker  
+
+
+### Other Resources
+[The Twelve-Factor App](https://12factor.net/)
