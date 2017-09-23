@@ -8,12 +8,12 @@ chmod +x ~/Downloads/bosh-cli-*
 sudo mv ~/Downloads/bosh-cli-* /usr/local/bin/bosh
 ```
 
-Then, download the Concourse Lite deployment manifest, `concourse-lite.yml`, from the latest [Concourse release](https://github.com/concourse/concourse/releases/latest). Then run:
+Then download the Concourse Lite deployment manifest, `concourse-lite.yml`, from the latest [Concourse release](https://github.com/concourse/concourse/releases/latest). Run:
 ```
 mv ~/Downloads/concourse-lite.yml ~
 bosh create-env ~/concourse-lite.yml
 ```
-It will take a few minutes to install Concourse. The web server will be running at http://192.168.100.4:8080.
+It will take a few minutes to deploy Concourse. Once deployed, the server will be running at http://192.168.100.4:8080.
 
 Finally download the [fly cli](https://concourse.ci/downloads.html), a tool for interacting with Concourse. Select the OS X version under **Fly Binaries**. Once downloaded, run:
 ```
