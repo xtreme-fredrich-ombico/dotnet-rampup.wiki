@@ -24,5 +24,7 @@ or add it to your `PATH`:
 export PATH=/usr/local/share/dotnet:$PATH
 ```
 
+**Up next:** [[IntelliJ Rider|devtools-Intellij-Rider]]
+
 #### References
 [dotnet on mac: "-bash: dotnet: command not found"](https://github.com/dotnet/cli/issues/4357)
