@@ -1,4 +1,4 @@
-In this section, you'll install Concourse, a Continuous Integration tool, into your local machine.
+In this section, you'll install Concourse, a Continuous Integration tool, into your local machine. We'll use this to build, test, and deploy the .NET app to CF.
 
 First, install [VirtualBox](https://www.virtualbox.org/wiki/Downloads), to manage the VM.
 
@@ -8,11 +8,23 @@ chmod +x ~/Downloads/bosh-cli-*
 sudo mv ~/Downloads/bosh-cli-* /usr/local/bin/bosh
 ```
 
-Then, download the Concourse Lite deployment manifest, `concourse-lite.yml`, from the latest [Concourse release](https://github.com/concourse/concourse/releases/latest). Then run
+Then, download the Concourse Lite deployment manifest, `concourse-lite.yml`, from the latest [Concourse release](https://github.com/concourse/concourse/releases/latest). Then run:
 ```
 mv ~/Downloads/concourse-lite.yml ~
 bosh create-env ~/concourse-lite.yml
 ```
+It will take a few minutes to install Concourse. The web server will be running at http://192.168.100.4:8080.
 
-The Concourse web server will be running at http://192.168.100.4:8080.
+Finally download the [fly cli](https://concourse.ci/downloads.html), a tool for interacting with Concourse. Select the OS X version under **Fly Binaries**. Once downloaded, run:
+```
+chmod +x ~/Downloads/fly_* 
+sudo mv ~/Downloads/fly_* /usr/local/bin/fly
+fly -t ci login -c http://192.168.100.4:8080
+```
+This makes `fly` executable, accessible anywhere, and configures it to target our local concourse instance.
 
+**Up next:** [[Building your first app]]
+
+#### References  
+[Bosh docs](http://bosh.io/)  
+[Concourse docs](https://concourse.ci/)  
