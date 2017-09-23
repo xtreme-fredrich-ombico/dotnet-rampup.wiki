@@ -44,3 +44,7 @@ The **wwwroot** directory is for publishing a static website. It will not be use
 The `appsettings.json` file is the default configuration file for the project. `appsettings.Development.json` contains configurations used only in the `Development` environment. You can specify additional configuration files with `appsettings.{environment}.json`.
 
 `Program.cs` contains the Main program, which runs a web server built with our `Startup` class. `Startup.cs` is where we'll define a lot of the setup for our db, and various Cloud Foundry plugins.
+
+**GitHub tag:** `dotnet-rest-api-start`
+
+**Up next:** [[Creating a RESTful API|Creating-a-RESTful-API]]  
