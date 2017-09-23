@@ -37,7 +37,7 @@ First is the top-level **Notes App (1 project)**. This is the top level *solutio
 
 Next is the **Notes App**. This is the *project* contained within the *solution*. The file is also not accessible via the **Solution Explorer**. Access it by doing a file search and typing `NotesApp.csproj`. This file is also auto-generated and may be manually modified for this tutorial.
 
-Next is the **Dependencies** section. Inside, you'll find **.NETCoreApp 2** indicating that we are using .NET Core 2 for our project. 
+In the **Dependencies** section, you'll find **.NETCoreApp 2** indicating that we are using .NET Core 2 for our project. 
 
 The **Packages** section provides a deep-dive into what dependencies we can import. **Microsoft.AspNetCore.All/2.0.0** is the default set of packages that comes with our project. You see this in the **SDK** section and also within `NotesApp.csproj`. Further packages that need to be added to our project will also appear in the **SDK** section and `NotesApp.csproj` file.
 
