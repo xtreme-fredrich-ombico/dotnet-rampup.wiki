@@ -1,4 +1,4 @@
 ### The Cloud Native App
-[[Intro|dotnet-intro]]  
-[[Creating a RESTful API|dotnet-rest-api]]  
-[[Adding a persistence layer|dotnet-persistence]]  
+[[Building your first app|Building-your-first-app]]  
+[[Creating a RESTful API|Creating-a-RESTful-API]]  
+[[Adding a persistence layer|Adding-a-persistence-layer]]  
