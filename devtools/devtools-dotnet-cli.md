@@ -7,6 +7,8 @@ It can also be installed using `brew`:
 brew cask install dotnet
 ```
 
+**Note that OS X 10.12 is required**
+
 Once complete, make sure it is accessible by typing:
 ```bash
 which dotnet
