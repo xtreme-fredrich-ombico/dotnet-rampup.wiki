@@ -39,5 +39,5 @@ Security
 Circuit Breaker  
 
 
-### Other Resources
+### External Resources
 [The Twelve-Factor App](https://12factor.net/)
