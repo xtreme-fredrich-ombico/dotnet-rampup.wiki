@@ -21,6 +21,12 @@ Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equ
 
 ####
 
-While you're there also add Moq, a mocking framework, to the <b>NotesApp.Tests</b> project.
+
+<details>
+  <summary>While you're there also add Moq, a mocking framework, to the <b>NotesApp.Tests</b> project.</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-nuget-moq.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-nuget-moq.png" />
+  </a>
+</details>
 
 ####
