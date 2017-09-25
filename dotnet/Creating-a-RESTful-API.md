@@ -69,7 +69,6 @@ Your `ItemGroup` should look something like:
 
 This changes the dependency versions we're using and adds a cli tool to `dotnet`. Run the test from the IDE to verify it still passes. Then in the command line, run:
 ```
-cd ~/RiderProjects/dotnet-rampup/NotesApp.Tests
 dotnet xunit
 ```
 
