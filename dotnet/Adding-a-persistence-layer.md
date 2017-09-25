@@ -69,7 +69,7 @@ As you can see, a database and table has automatically been added.
 Run the tests a couple of times. Note that tests in `NotesControllerTest` start failing. Since it is also using the real database, the tests that add entries utilize the mysql database. We'd like to have mysql, but we also need the controller tests to pass. As such, we'll need to make use of environments such that controller tests utilize the in-memory db while mysql is used at runtime.
 
 In the `NotesControllerTest` class, we'll update the `_server` setup to use a different environment:
-```
+```c#
 _server = new TestServer(new WebHostBuilder()
             .UseEnvironment("Integration Test")
             .UseStartup<Startup>());
