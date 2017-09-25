@@ -67,3 +67,63 @@ mysql> select * from NotesSet;
 As you can see, a database and table has automatically been added.
 
 Run the tests a couple of times. Note that tests in `NotesControllerTest` start failing. Since it is also using the real database, the tests that add entries utilize the mysql database. We'd like to have mysql, but we also need the controller tests to pass. As such, we'll need to make use of environments such that controller tests utilize the in-memory db while mysql is used at runtime.
+
+In the `NotesControllerTest` class, we'll update the `_server` setup to use a different environment:
+```
+_server = new TestServer(new WebHostBuilder()
+            .UseEnvironment("Integration Test")
+            .UseStartup<Startup>());
+```
+The environment chosen is `Integration Test`. 
+
+Update the `Startup` class as follows:
+``` c#
+public class Startup
+{
+    public Startup(IConfiguration configuration)
+    {
+        Configuration = configuration;
+    }
+
+    public IConfiguration Configuration { get; }
+    public IHostingEnvironment Environment { get; set; }
+
+    // This method gets called by the runtime. Use this method to add services to the container.
+    public void ConfigureServices(IServiceCollection services)
+    {
+        services.AddDbContext<NoteContext>(opt =>
+        {
+            if (Environment.IsEnvironment("Integration Test"))
+            {
+                opt.UseInMemoryDatabase();
+            }
+            else
+            {
+                var hostname = "localhost";
+                var name = "notes";
+                var username = "root";
+                var password = "password";
+                opt.UseMySql($@"Server={hostname};database={name};uid={username};pwd={password};");    
+            }
+        });
+
+        services.AddTransient(typeof(NoteService));
+
+        services.AddMvc();
+    }
+
+    // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
+    public void Configure(IApplicationBuilder app, IHostingEnvironment env)
+    {
+        if (env.IsDevelopment())
+        {
+            app.UseDeveloperExceptionPage();
+        }
+
+        Environment = env;
+        app.UseMvc();
+    }
+}
+```
+
+A `Environment` field now exists. It is populated in the `Configure()` and utilized when the db context is added. By using `UseInMemoryDatabase` only when the environment is `Integration Test` we'll be able to use mysql in all other cases. Run the tests again and verify it is working.
