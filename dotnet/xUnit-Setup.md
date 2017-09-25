@@ -5,8 +5,8 @@ We'll be adding tests in a separate project called `NotesApp.Tests`. With a sepa
 
 <details>
   <summary>Select <b>xUnit Test project</b> under the <b>.NET Core</b> section</summary>
-  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-new-tests-project.png">
-    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-new-tests-project.png" />
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-xunit-setup-new-tests-project.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-xunit-setup-new-tests-project.png" />
   </a>
 </details>
 
@@ -14,8 +14,8 @@ We'll be adding tests in a separate project called `NotesApp.Tests`. With a sepa
 
 <details>
   <summary>Your project should now look like this:</summary>
-  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-new-tests-project.png">
-    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-new-tests-project.png" />
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-xunit-setup-project-structure.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-xunit-setup-project-structure.png" />
   </a>
 </details>
 
