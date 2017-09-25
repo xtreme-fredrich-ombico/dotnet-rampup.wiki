@@ -141,6 +141,48 @@ services.AddTransient(typeof(NoteService));
 ```
 For more info about `AddTransient`, see this link on [Service Lifetimes and Registration Options](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection#service-lifetimes-and-registration-options).
 
+Let's add a couple more tests:
+
+``` c#
+[Fact]
+public async void GetByIdReturnsNote()
+{
+    var response = await _client.GetAsync("/api/notes/1");
+    response.EnsureSuccessStatusCode();
+
+    var responseString = await response.Content.ReadAsStringAsync();
+    
+    var note = JsonConvert.DeserializeObject<Note>(responseString);
+    Assert.Equal(1, note.Id);
+    Assert.Equal("Note 1", note.Body);
+}
+
+[Fact]
+public async void CreateAddsNote()
+{
+    var requestBody = JsonConvert.SerializeObject(new Note() {Body = "Write code"});
+    var httpContent = new StringContent(requestBody, Encoding.UTF8, "application/json");
+
+    var response = await _client.PostAsync("/api/notes", httpContent);
+    response.EnsureSuccessStatusCode();
+    
+    var url = response.Headers.Location;
+    var todoItemResponse = await _client.GetAsync(url);
+    var responseString = await todoItemResponse.Content.ReadAsStringAsync();
+    
+    var note = JsonConvert.DeserializeObject<Note>(responseString);
+    
+    Assert.Equal("Write code", note.Body);
+    Assert.Equal(2, note.Id);
+}
+```
+
+The first test checks the `GET /api/notes/{id}` endpoint, while the second test checks the `POST /api/notes` endpoint. The latter also makes use of the location header field returned in the `POST` call to get the newly created note. Run the tests and see these two fail.
+
+
+
+
 **References**  
 [Configuring DbContext](https://docs.microsoft.com/en-us/ef/core/miscellaneous/configuring-dbcontext)  
 [Service Lifetimes and Registration Options](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection#service-lifetimes-and-registration-options)  
+[HTTP Location](https://en.wikipedia.org/wiki/HTTP_location)  
