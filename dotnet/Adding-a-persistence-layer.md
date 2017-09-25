@@ -127,3 +127,9 @@ public class Startup
 ```
 
 A `Environment` field now exists. It is populated in the `Configure()` and utilized when the db context is added. By using `UseInMemoryDatabase` only when the environment is `Integration Test` we'll be able to use mysql in all other cases. Run the tests again and verify they pass.
+
+This works for now, but we'd rather not hardcode these parameters in. That would make it difficult to change at runtime. Fortunately there's a way around this. Let's take a look at configuration next.
+
+**Git tag:** `dotnet-config-start`
+
+**Up next:** [[Configuring your app]]
