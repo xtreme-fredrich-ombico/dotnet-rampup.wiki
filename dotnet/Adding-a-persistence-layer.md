@@ -11,8 +11,11 @@ brew services start mysql
 For our project, we'll be using [Pomelo.EntityFrameworkCore.MySql](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql) to integrate with a mysql db.
 
 <details>
-  <summary>Add the <b>Pomelo.EntityFrameworkCore.MySql</b> from NuGet.</summary>
-  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-reference-project.png">
-    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-reference-project.png" />
+  <summary>Add the <b>Pomelo.EntityFrameworkCore.MySql</b> from NuGet to <b>NotesApp</b> project.</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-mysq-pomelo-nuget.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-mysq-pomelo-nuget.png" />
   </a>
 </details>
+
+####
+
