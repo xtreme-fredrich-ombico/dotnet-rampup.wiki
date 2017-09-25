@@ -4,4 +4,14 @@ In this section, we'll build a RESTful endpoint for our project. When the new pr
 
 There are also methods attributed with `HttpGet`, `HttpPost`, `HttpPut`, and `HttpDelete` indicating the basic crud operations for the api. Try running the app and opening http://localhost:5000/api/values to verify it returns `["value1", "value2"]`.
 
-Let's first rename this class to `NotesController` as we are making a notes app. Also update the comments to replace `value` with notes, since the endpoint will now be `/api/notes`.
+Let's first rename this class to `NotesController` as we are making a notes app. Also update the comments to replace `value` with `notes`, since the endpoint will now be `/api/notes`.
+
+Now we'll start writing tests for our api. We'll add the tests in a separate project called `NotesApp.Tests`. Right-click the `NotesApp` project and select **New Project**. 
+
+<details>
+  <summary>Select <b>xUnit Test project</b> under the <b>.NET Core</b> section</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/devtools/devtools-dotnet-sdk-and-cli-installation.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/devtools/devtools-dotnet-sdk-and-cli-installation.png" />
+  </a>
+</details>
+
