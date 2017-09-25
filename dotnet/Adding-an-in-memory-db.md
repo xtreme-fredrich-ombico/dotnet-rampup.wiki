@@ -1,4 +1,4 @@
-**Git initial tag:** dotnet-in-memory-db-start
+**Git initial tag:** `dotnet-in-memory-db-start`
 
 ### Setting up the NotesService
 In this section, we'll make use of an in-memory database to store our notes. 
@@ -138,7 +138,11 @@ public class NoteService
 }
 ```
 
-As you can see the `NotesSet` in the `DbContext` is used to add and query the notes from the db. *Also note that there is one item added in when the db is created.*
+As you can see the `NotesSet` in the `DbContext` is used to add and query the notes from the db. The line:
+```
+_context.Database.EnsureCreated();
+```
+will create the tables based on the structure of the `Note` model. *Also note one item is added when the table is empty.*
 
 **Update and Delete implementations have been skipped for this tutorial.**
 
@@ -189,8 +193,67 @@ public async void CreateAddsNote()
 
 The first test checks the `GET /api/notes/{id}` endpoint, while the second test checks the `POST /api/notes` endpoint. The latter also makes use of the location header field returned in the `POST` call to get the newly created note. Run the tests and see these two fail.
 
+Let's update the `NotesController`:
+```c#
+private readonly NoteService _noteService;
 
+public NotesController(NoteService noteService)
+{
+    _noteService = noteService;
+}
 
+// GET api/notes
+[HttpGet]
+public IEnumerable<Note> Get()
+{
+    return _noteService.GetNotes();
+}
+
+// GET api/notes/5
+[HttpGet("{id}", Name = "GetNote")]
+public IActionResult Get(int id)
+{
+    var todoItem = _noteService.GetById(id);
+    if (todoItem == null)
+    {
+        return NotFound();
+    }
+    return new ObjectResult(todoItem);
+}
+
+// POST api/notes
+[HttpPost]
+public IActionResult Post([FromBody] Note note)
+{
+    if (note == null)
+    {
+        return BadRequest();
+    }
+
+    _noteService.Add(note);
+
+    return CreatedAtRoute("GetNote", new Note { Id = note.Id}, note);
+}
+```
+
+The `NoteService` is injected in the constructor. 
+
+For getting the list of items, `IEnumerable<Note>` works nicely with the returned `List<Note>` from `GetNotes()`.
+
+For getting by id, a `Name` parameter has been added to the attribute, for use in the `POST` section. The response type has been updated to `IActionResult`. An `ObjectResult` is returned that wraps the model being returned.
+
+For creating a new note, `IActionResult` is also used. `CreatedAtRoute` utilizes the `Name = "GetNote"` to fill in the `Location` header that the test requires.
+
+The header looks like:
+```
+Location: http://localhost:5000/api/Notes/2
+```
+
+The in-memory database is pretty useful, but we'll lose our data if the hosted app shuts down. Let's take a look at adding a persistent storage.
+
+**Git tag:** `dotnet-mysql-start`
+
+**Up next:** [[Adding a persistence layer]]
 
 **References**  
 [Configuring DbContext](https://docs.microsoft.com/en-us/ef/core/miscellaneous/configuring-dbcontext)  
