@@ -46,7 +46,7 @@ public class NoteServiceTest
     public NoteServiceTest()
     {
         _dbContextOptions = new DbContextOptionsBuilder<NoteContext>()
-            .UseInMemoryDatabase(databaseName: Guid.NewGuid().ToString())
+            .UseInMemoryDatabase()
             .Options;
     }
     
@@ -141,9 +141,10 @@ services.AddTransient(typeof(NoteService));
 ```
 For more info about `AddTransient`, see this link on [Service Lifetimes and Registration Options](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection#service-lifetimes-and-registration-options).
 
-Let's add a couple more tests:
+Going back to the `NotesControllerTest`, let's add some new tests:
 
 ``` c#
+
 [Fact]
 public async void GetByIdReturnsNote()
 {
@@ -151,7 +152,7 @@ public async void GetByIdReturnsNote()
     response.EnsureSuccessStatusCode();
 
     var responseString = await response.Content.ReadAsStringAsync();
-    
+
     var note = JsonConvert.DeserializeObject<Note>(responseString);
     Assert.Equal(1, note.Id);
     Assert.Equal("Note 1", note.Body);
@@ -165,13 +166,13 @@ public async void CreateAddsNote()
 
     var response = await _client.PostAsync("/api/notes", httpContent);
     response.EnsureSuccessStatusCode();
-    
+
     var url = response.Headers.Location;
     var todoItemResponse = await _client.GetAsync(url);
     var responseString = await todoItemResponse.Content.ReadAsStringAsync();
-    
+
     var note = JsonConvert.DeserializeObject<Note>(responseString);
-    
+
     Assert.Equal("Write code", note.Body);
     Assert.Equal(2, note.Id);
 }
