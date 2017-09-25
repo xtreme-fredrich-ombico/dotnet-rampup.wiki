@@ -95,7 +95,7 @@ public class Startup
         {
             if (Environment.IsEnvironment("Integration Test"))
             {
-                opt.UseInMemoryDatabase();
+                opt.UseInMemoryDatabase("notes");
             }
             else
             {
