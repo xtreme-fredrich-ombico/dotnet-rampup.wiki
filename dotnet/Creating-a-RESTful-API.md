@@ -30,3 +30,20 @@ Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equ
 </details>
 
 ####
+
+Add a `TestServer` and and `HttpClient` as fields:
+```c#
+private TestServer _server;
+private HttpClient _client;
+
+public NotesControllerTest()
+{
+    _server = new TestServer(new WebHostBuilder()
+        .UseStartup<Startup>());
+    _client = _server.CreateClient();
+}
+```
+
+The `Startup` class comes from the main project, and is shown as an error as the test project does not have a reference to the main project. 
+
+Resolve this by adding the reference to the project.
