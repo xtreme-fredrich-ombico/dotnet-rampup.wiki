@@ -242,9 +242,9 @@ For getting the list of items, `IEnumerable<Note>` works nicely with the returne
 
 For getting by id, a `Name` parameter has been added to the attribute, for use in the `POST` section. The response type has been updated to `IActionResult`. An `ObjectResult` is returned that wraps the model being returned.
 
-For creating a new note, `IActionResult` is also used. `CreatedAtRoute` utilizes the `Name = "GetNote"` to fill in the `Location` header that the test requires.
+For creating a new note, `IActionResult` is also used. `CreatedAtRoute` utilizes the `Name = "GetNote"` from the attribute in `GET api/notes/{id}` to fill in the `Location` header that the test requires.
 
-The header looks like:
+The returned location header looks like:
 ```
 Location: http://localhost:5000/api/Notes/2
 ```
