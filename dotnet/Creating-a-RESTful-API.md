@@ -12,4 +12,9 @@ We're going to make use of the `TestServer` class, a part of the **Microsoft.Asp
 
 Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equivalent to MavenCentral, JCenter, npm, etc). The IDE has a built in NuGet browser where you can search and add NuGet packages to the project. Navigate to **View -> Tool Windows -> NuGet**. It also appears on the bottom of your screen in between **TODO** and **Unit Tests**
 
-Open it and search for **Microsoft.AspNetCore.TestHost** and add it to the **NotesApp.Tests** project. 
+<details>
+  <summary>Open it and search for <b>Microsoft.AspNetCore.TestHost</b> and add it to the <b>NotesApp.Tests</b> project. </summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-nuget-testhost.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-nuget-testhost.png" />
+  </a>
+</details>
