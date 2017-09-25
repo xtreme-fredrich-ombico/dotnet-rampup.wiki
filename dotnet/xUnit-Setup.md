@@ -82,7 +82,7 @@ xUnit.net Console Runner (64-bit .NET Core 4.6.00001.0)
    NotesApp.Tests  Total: 1, Errors: 0, Failed: 0, Skipped: 0, Time: 0.131s
 ```
 
-With this, we'll be able to run tests from the command line.
+With this, we'll be able to run tests from the command line in our CI environment.
 
 **Git tag:** `dotnet-rest-api-start`
 
