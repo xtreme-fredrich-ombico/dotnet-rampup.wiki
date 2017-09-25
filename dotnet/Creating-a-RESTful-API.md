@@ -119,4 +119,3 @@ Before we go into more tests and endpoints, it's a good idea at this point to st
 
 **References**  
 [Comparing xUnit.net to other frameworks](https://xunit.github.io/docs/comparisons.html#assertions)  
-[HTTP Location](https://en.wikipedia.org/wiki/HTTP_location)  
