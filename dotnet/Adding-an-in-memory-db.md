@@ -57,9 +57,9 @@ public class NoteServiceTest
         using (var context = new NoteContext(_dbContextOptions))
         {
             var service = new NoteService(context);
-            note = service.Add("note 1");
+            note = service.Add(new Note() { Body = "Note"});
         }
-        Assert.Equal("note 1", note.Body);
+        Assert.Equal("Note", note.Body);
     }
 
     [Fact]
@@ -69,15 +69,16 @@ public class NoteServiceTest
         using (var context = new NoteContext(_dbContextOptions))
         {
             var service = new NoteService(context);
-            service.Add("note 1");
-            service.Add("note 2");
+            service.Add(new Note() { Body = "Note A"});
+            service.Add(new Note() { Body = "Note B"});
 
             notes = service.GetNotes();
         }
-            
-        Assert.Equal(2, notes.Count);
-        Assert.Equal("note 1", notes.ElementAt(0).Body);
-        Assert.Equal("note 2", notes.ElementAt(1).Body);
+        
+        Assert.Equal(3, notes.Count);
+        Assert.Equal("Note 1", notes.ElementAt(0).Body); // assume there's one item already in db
+        Assert.Equal("Note A", notes.ElementAt(1).Body);
+        Assert.Equal("Note B", notes.ElementAt(2).Body);
     }
 
     [Fact]
@@ -87,17 +88,17 @@ public class NoteServiceTest
         using (var context = new NoteContext(_dbContextOptions))
         {
             var service = new NoteService(context);
-            var item = service.Add("note 1");
+            var item = service.Add(new Note() { Body = "Note X"});
 
             note = service.GetById(item.Id);
         }
         
-        Assert.Equal("note 1", note.Body);
+        Assert.Equal("Note X", note.Body);
     }
 }
 ```
 
-Add the missing methods, `Add`, `GetNotes`, and `GetById`, into `NoteService`. This suite of tests check adding, getting a list of notes, and getting a note by id. Run the tests to see them fail.
+Add the missing methods, `Add`, `GetNotes`, and `GetById`, into `NoteService`. This suite of tests check adding, getting a list of notes, and getting a note by id. Run the tests to see them fail. *Also recall that we are assuming our database has one note already added.*
 
 Now add the implementations to make the test pass:
 ```c#
@@ -108,11 +109,19 @@ public class NoteService
     public NoteService(NoteContext context)
     {
         _context = context;
+        
+        _context.Database.EnsureCreated();
+        
+        if (!_context.NotesSet.Any())
+        {
+            _context.NotesSet.Add(new Note() { Body = "Note 1"});
+            _context.SaveChanges();
+        }
     }
 
-    public Note Add(string note)
+    public Note Add(Note note)
     {
-        EntityEntry<Note> entityEntry = _context.Add(new Note() { Body = note});
+        EntityEntry<Note> entityEntry = _context.Add(note);
         _context.SaveChanges();
         return entityEntry.Entity;
     }
@@ -129,7 +138,7 @@ public class NoteService
 }
 ```
 
-As you can see the `NotesSet` in the `DbContext` is used to add and query the notes from the db.
+As you can see the `NotesSet` in the `DbContext` is used to add and query the notes from the db. *Also note that there is one item added in when the db is created.*
 
 **Update and Delete implementations have been skipped for this tutorial.**
 
