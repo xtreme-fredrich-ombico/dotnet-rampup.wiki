@@ -33,7 +33,7 @@ services.AddDbContext<NoteContext>(opt =>
 ```
 
 Replace username and password with your credentials. Run the app, and make an api call to http://localhost:5000/api/notes. You should see the default note added:
-```
+```json
 [
     {
         "id": 1,
