@@ -39,7 +39,9 @@ In the **Dependencies** section, you'll find **.NETCoreApp 2** indicating that w
 
 The **Packages** section provides a deep-dive into what dependencies we can import. **Microsoft.AspNetCore.All/2.0.0** is the default set of packages that comes with our project. You see this in the **SDK** section and also within `NotesApp.csproj`. Further packages that need to be added to our project will also appear in the **SDK** section and `NotesApp.csproj` file.
 
-The **wwwroot** directory is for publishing a static website. It will not be used in this tutorial.
+The `Controllers` directory contains an auto-generated controller which we'll be updating in this tutorial.
+
+The `wwwroot` directory is for publishing a static website. It will not be used in this tutorial.
 
 The `appsettings.json` file is the default configuration file for the project. `appsettings.Development.json` contains configurations used only in the `Development` environment. You can specify additional configuration files with `appsettings.{environment}.json`.
 
