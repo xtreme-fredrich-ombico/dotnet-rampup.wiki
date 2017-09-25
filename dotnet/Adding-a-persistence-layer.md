@@ -126,4 +126,4 @@ public class Startup
 }
 ```
 
-A `Environment` field now exists. It is populated in the `Configure()` and utilized when the db context is added. By using `UseInMemoryDatabase` only when the environment is `Integration Test` we'll be able to use mysql in all other cases. Run the tests again and verify it is working.
+A `Environment` field now exists. It is populated in the `Configure()` and utilized when the db context is added. By using `UseInMemoryDatabase` only when the environment is `Integration Test` we'll be able to use mysql in all other cases. Run the tests again and verify they pass.
