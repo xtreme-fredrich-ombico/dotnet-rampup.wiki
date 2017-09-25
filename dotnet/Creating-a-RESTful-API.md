@@ -21,7 +21,6 @@ Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equ
 
 ####
 
-
 <details>
   <summary>While you're there also add Moq, a mocking framework, to the <b>NotesApp.Tests</b> project.</summary>
   <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-nuget-moq.png">
@@ -31,7 +30,19 @@ Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equ
 
 ####
 
-Add a `TestServer` and and `HttpClient` as fields:
+These changes are reflected as new `<PackageReference>` entries in the `NotesApp.Tests.csproj`.
+
+In the **NotesApp** project, create a `Models` folder and add a `Note` class, which looks as follows:
+```c#
+public class Note
+{
+    public long Id { get; set; }
+    public string Body { get; set; }
+}
+```
+We've got two fields, an `Id` for a unique id, and `Body` for the contents.
+
+Now let's start writing some tests. In the `NotesControllerTests` class, initialize a `TestServer` and `HttpClient` as follows:
 ```c#
 private TestServer _server;
 private HttpClient _client;
@@ -46,4 +57,66 @@ public NotesControllerTest()
 
 The `Startup` class comes from the main project, and is shown as an error as the test project does not have a reference to the main project. 
 
-Resolve this by adding the reference to the project.
+####
+
+<details>
+  <summary>Resolve this by adding the reference to the project.</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-reference-project.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-restapi-reference-project.png" />
+  </a>
+</details>
+
+####
+
+The constructor is used as a setup method which executes before each tests. It is the equivalent of `@Before` in junit 4 or `@BeforeEach` in junit 5.
+
+Let's add a test to get a list of notes. We'll build our api to always have at least one note returned by default.
+
+```c#
+[Fact]
+public async void GetAllReturnsList()
+{
+    var response = await _client.GetAsync("/api/notes");
+    response.EnsureSuccessStatusCode();
+
+    var responseString = await response.Content.ReadAsStringAsync();
+    
+    var notes = JsonConvert.DeserializeObject<Note[]>(responseString);
+    Assert.Equal(1, notes.Length);
+    Assert.Equal(1, notes[0].Id);
+    Assert.Equal("Note 1", notes[0].Body);
+}
+```
+
+Let's take a look at the test. We've got a `[Fact]` attribute, to denote this method as a test, similar to `@Test` in junit. We make an api call to `/api/notes`, and ensure the response is successful (HTTP code 2xx). The body is read and deserialized into an array of `Note` objects. The array length is checked, as well as the id and body of the first item in the array.
+
+Now, let's get the test to pass. In the `NotesController`, update the `Get()` method as follows:
+``` c#
+[HttpGet]
+public IEnumerable<Note> Get()
+{
+    return new Note[] { new Note() { Id = 1, Body = "Note 1"} };
+}
+```
+
+Run the test again and it should pass.
+
+If you run the main app and open http://localhost:5000/api/notes in your browser, you should see 
+```json
+[
+    {
+        "id": 1,
+        "body": "Note 1"
+    }
+]
+```
+
+Before we go into more tests and endpoints, it's a good idea at this point to start using a database. We'll integrate an in-memory database in the next section.
+
+**Git tag:** `dotnet-in-memory-db-start`
+
+**Up next:** [[Adding an in-memory db]]
+
+**References**  
+[Comparing xUnit.net to other frameworks](https://xunit.github.io/docs/comparisons.html#assertions)  
+[HTTP Location](https://en.wikipedia.org/wiki/HTTP_location)  
