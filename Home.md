@@ -9,6 +9,7 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 
 ### A .NET Core App
 [[Building your first app]]  
+[[xUnit Setup]]  
 [[Creating a RESTful API]]  
 [[Adding a persistence layer]]  
 
