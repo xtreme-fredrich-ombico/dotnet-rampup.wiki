@@ -131,6 +131,8 @@ public class NoteService
 
 As you can see the `NotesSet` in the `DbContext` is used to add and query the notes from the db.
 
+**Update and Delete implementations have been skipped for this tutorial.**
+
 ### Using the NoteService
 
 To utilize the `NoteService` in our controller, we'll first have to first make it available for dependency injection. In `Startup.cs`, add the following line after adding the db context:
