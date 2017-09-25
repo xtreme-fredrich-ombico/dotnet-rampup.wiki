@@ -11,6 +11,7 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[Building your first app]]  
 [[xUnit Setup]]  
 [[Creating a RESTful API]]  
+[[Adding an in memory db]]  
 [[Adding a persistence layer]]  
 
 ### Continuous Integration / Deployment
