@@ -1,6 +1,6 @@
-We will install PCF Dev locally to simulate the PCF environment. Prior to this, you must have [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed. You will need to setup a free account on the Pivotal Network as you download PCF Dev from [here](https://network.pivotal.io/products/pcfdev).
+We will install PCF Dev locally to simulate the PCF environment. Prior to this, you must have [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed. You will need to setup a free account on the Pivotal Network as you download PCF Dev from [here](https://network.pivotal.io/products/pcfdev). Follow the instructions [here](https://docs.pivotal.io/pcf-dev/install-osx.html) to install it on OSX.
 
-Once downloaded, follow the instructions are below (your version might be different):
+Once downloaded, follow the instructions below (your version might be different):
 ```
 cd ~/Downloads
 ./pcfdev-v0.28.0+PCF1.11.0-osx
@@ -41,3 +41,9 @@ Space:          pcfdev-space
 ```
 
 Take note of the user, password and org, as these will be used in a future tutorial.
+
+**Up next:** [[Building your first app]]
+
+**References**  
+[PCF Dev Download](https://network.pivotal.io/products/pcfdev)  
+[Installing PCF Dev on Mac OS X](https://docs.pivotal.io/pcf-dev/install-osx.html)  
