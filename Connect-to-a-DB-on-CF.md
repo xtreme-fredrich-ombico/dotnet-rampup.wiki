@@ -121,3 +121,8 @@ That's it! Push up the code, wait for it to deploy, and then run a GET on http:/
     }
 ]
 ```
+
+
+**Git tag:** `ci-smoke-test-start`
+
+**Up next:** [[Smoke tests]]
