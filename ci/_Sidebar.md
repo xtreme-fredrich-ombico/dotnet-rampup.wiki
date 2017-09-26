@@ -1,2 +1,2 @@
-### Continuous Integration / Deployment
+### CI / CD
 [[CI Setup]]  
