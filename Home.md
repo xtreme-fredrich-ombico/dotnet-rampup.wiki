@@ -6,6 +6,7 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[.NET SDK and dotnet cli]]  
 [[IntelliJ Rider]]  
 [[Deploy Concourse]]  
+[[PCF Dev]]  
 
 ### A .NET Core App
 [[Building your first app]]  
