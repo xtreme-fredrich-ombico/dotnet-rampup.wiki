@@ -83,6 +83,8 @@ The section of interest to us is in the `VCAP_SERVICES` object. Let's update our
 "vcap:services:p-mysql:0:credentials:password": "password"
 ```
 
+Note the structure of the variables and how they map to the json structure of `VCAP_SERVICES`.
+
 Update `Startup.cs` with the new variables:
 ```c#
 var hostname = $@"{Configuration["vcap:services:p-mysql:0:credentials:hostname"]}";
