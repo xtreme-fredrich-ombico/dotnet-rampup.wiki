@@ -42,3 +42,7 @@ MySql.Data.MySqlClient.MySqlException (0x80004005): Access denied for user 'test
 ```
 
 The use of environment variables to overwrite `appsettings.json` will be how we'll configure our app for the cloud.
+
+**Git tag:** `ci-build-test-start`
+
+**Up next:** [[CI Setup]]
