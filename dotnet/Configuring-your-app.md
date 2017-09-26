@@ -4,11 +4,14 @@ In this section, we'll configure our app so that the credentials are no longer h
 
 In `Startup.cs`, add a setter to the `Configuration` field. Then before the `Environment` is set, add the following:
 ```c#
-Configuration = new ConfigurationBuilder()
-                .SetBasePath(env.ContentRootPath)
-                .AddJsonFile("appsettings.json")
-                .AddEnvironmentVariables()
-                .Build();
+if (!env.IsEnvironment("Integration Test"))
+{
+    Configuration = new ConfigurationBuilder()
+        .SetBasePath(env.ContentRootPath)
+        .AddJsonFile("appsettings.json")
+        .AddEnvironmentVariables()
+        .Build();
+}
 ```
 
 This setups the configuration file with `appsettings.json` as well as adds environment variables. Now replace the hard-coded credentials in `Startup.cs` with:
