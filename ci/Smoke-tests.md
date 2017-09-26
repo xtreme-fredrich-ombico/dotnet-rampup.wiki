@@ -78,7 +78,7 @@ In our constructor, we use the configuration to retrieve an `Endpoint` parameter
 ```
 This will allow us to run our smoke test locally and change it at runtime for the deployed app.
 
-In the test `GetReturnsListOfNotes`, we parse the body into an array using `JArray.parse` and run tests against the first item. *Recall that we initialize our db with one item.*
+In the test `GetReturnsListOfNotes`, we parse the body into an array using `JArray.Parse()` and run tests against the first item. *Recall that we initialize our db with one item.*
 
 The test `GetByIdReturnsOneNote` does similar checks, but uses `JObject.Parse()` to parse it directly into an object.
 
