@@ -3,9 +3,24 @@
 In this section, we'll add smoke tests to run against our deployed app.
 
 ### Smoke tests code
-Let's add a new project into the **NotesApp** solution called **NotesApp.SmokeTests**
 
-Our project should now look like this.
+<details>
+  <summary>Let's add a new project into the <b>NotesApp</b> solution called <b>NotesApp.SmokeTests</b></summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-add-smoketests.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-add-smoketests.png" />
+  </a>
+</details>
+
+####
+
+<details>
+  <summary>Our project should now look like this:</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-smoke-tests-project-structure.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-smoke-tests-project-structure.png" />
+  </a>
+</details>
+
+####
 
 Update the `NotesApp.SmokeTests.csproj` file to get `dotnet xunit` working from the command line, similar to when we added the `NotesApp.Tests` project.
 
@@ -121,4 +136,15 @@ run:
 
 Update the pipeline and push up the code.
 
-It should now look like this.
+<details>
+  <summary>It should now look like this.</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-pipeline-smoke-test.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-pipeline-smoke-test.png" />
+  </a>
+</details>
+
+####
+
+**Git tag:**
+
+**Up next:**
