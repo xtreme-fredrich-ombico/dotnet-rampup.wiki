@@ -19,9 +19,8 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 ### Continuous Integration / Deployment
 [[CI Setup]]  
 [[CF Deployment]]  
-Configuring environment variables  
-Writing a smoke test  
-Adding the smoke test to the pipeline  
+[[Connect to a DB on CF]]  
+[[Smoke tests]]  
 Blue-Green Deployment  
 Promoting to higher environments  
 
