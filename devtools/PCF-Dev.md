@@ -40,7 +40,7 @@ Space:          pcfdev-space
 
 ```
 
-Take note of the user, password and org, as these will be used in a future tutorial.
+Take note of the user, password, api, and org, as these will be used in a future tutorial.
 
 **Up next:** [[Building your first app]]
 
