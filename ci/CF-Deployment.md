@@ -84,7 +84,14 @@ fly -t ci set-pipeline -p pipeline -c ci/pipeline.yml -l ci/variables.yml
 
 Then push up the changes to GitHub.
 
-Your updated pipeline should look like this:
+<details>
+  <summary>Your pipeline should look like this:</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-pipeline-deploy.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-pipeline-deploy.png" />
+  </a>
+</details>
+
+####
 
 Use postman to make an api call to http://notes.local.pcfdev.io/api/notes. Instead of an HTTP 200, we get an HTTP 500. That indicates the app was deployed but is encountering an issue. Get the recent logs with:
 ```
