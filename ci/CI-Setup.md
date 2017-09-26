@@ -72,3 +72,18 @@ Now using the `fly` cli from the `NotesApp` directory, deploy the pipeline:
 fly -t ci set-pipeline -p pipeline -c ci/pipeline.yml -l ci/variables.yml
 ```
 This creates a pipeline called `pipeline` using the configuration at `ci/pipeline.yml` and loads variables from `ci/variables.yml` Unpause the pipeline to start it.
+
+<details>
+  <summary>Your pipeline should look like this:</summary>
+  <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-pipeline-test.png">
+    <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/ci/ci-pipeline-test.png" />
+  </a>
+</details>
+
+####
+
+Next up, we'll look into deploying this on Cloud Foundry.
+
+**Git tag:**  `ci-deploy-cf-start`
+
+**Up next:** [[CF Deployment]]
