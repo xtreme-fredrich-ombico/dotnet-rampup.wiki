@@ -104,3 +104,7 @@ MySql.Data.MySqlClient.MySqlException (0x80004005): Unable to connect to any of 
 ```
 
 We need to update our hosted app, since it can't talk to our mysql db. 
+
+**Git tag:** `ci-db-config`
+
+**Up next:** [[Connect to a DB on CF]]
