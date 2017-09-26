@@ -23,7 +23,7 @@ fly -t ci login -c http://192.168.100.4:8080
 ```
 This makes `fly` executable, accessible anywhere, and configures it to target our local concourse instance.
 
-**Up next:** [[Building your first app]]
+**Up next:** [[PCF Dev]]
 
 #### References  
 [Bosh docs](http://bosh.io/)  
