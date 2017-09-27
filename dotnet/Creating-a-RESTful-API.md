@@ -1,4 +1,4 @@
-**Git initial tag:** `dotnet-rest-api-start`
+**Git initial tag:** [dotnet-rest-api-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-rest-api-start)
 
 In this section, we'll build a RESTful endpoint for our project. When the new project was created, an auto-generated `ValuesController` class was created. Start by taking a look at the class. The class has an attribute `Route` with the parameter `api/[controller]`. (Attributes are similar to Java's annotations) This routes requests for `/api/values` this class. 
 
@@ -113,7 +113,7 @@ If you run the main app and open http://localhost:5000/api/notes in your browser
 
 Before we go into more tests and endpoints, it's a good idea at this point to start using a database. We'll integrate an in-memory database in the next section.
 
-**Git tag:** `dotnet-in-memory-db-start`
+**Git tag:** [dotnet-in-memory-db-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-in-memory-db-start)
 
 **Up next:** [[Adding an in-memory db]]
 
