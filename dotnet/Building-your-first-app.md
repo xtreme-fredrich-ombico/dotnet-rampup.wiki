@@ -47,6 +47,6 @@ The `appsettings.json` file is the default configuration file for the project. `
 
 `Program.cs` contains the Main program, which runs a web server built with our `Startup` class. `Startup.cs` is where we'll define a lot of the setup for our db, and various Cloud Foundry plugins.
 
-**Git tag:** `dotnet-xunit-setup-start`
+**Git tag:** [dotnet-xunit-setup-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-xunit-setup-start)
 
 **Up next:** [[xUnit Setup]]  
