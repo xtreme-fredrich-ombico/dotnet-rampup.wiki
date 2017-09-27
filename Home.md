@@ -22,7 +22,6 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[Connect to a DB on CF]]  
 [[Smoke tests]]  
 [[Blue-Green Deployment]]  
-Promoting to higher environments  
 
 ### Steeltoe
 Introduction  
