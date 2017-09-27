@@ -1,4 +1,4 @@
-**Git initial tag:** `ci-deploy-cf-start`
+**Git initial tag:** [ci-deploy-cf-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-deploy-cf-start)
 
 In this section, we'll update the pipeline to deploy to our local instance of PCF Dev. If you have not installed it, follow the instructions [[here|PCF Dev]].
 
@@ -105,6 +105,6 @@ MySql.Data.MySqlClient.MySqlException (0x80004005): Unable to connect to any of 
 
 We need to update our hosted app, since it can't talk to our mysql db. 
 
-**Git tag:** `ci-db-config`
+**Git tag:** [ci-db-config](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-db-config)
 
 **Up next:** [[Connect to a DB on CF]]
