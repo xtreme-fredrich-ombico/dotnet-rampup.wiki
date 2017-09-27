@@ -1,4 +1,4 @@
-**Git initial tag:** `ci-deploy-cf-start`
+**Git initial tag:** [ci-deploy-cf-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-deploy-cf-start)
 
 In this section, we'll configure our app to talk to a db on our cf instance.
 
@@ -125,6 +125,6 @@ That's it! Push up the code, wait for it to deploy, and then run a GET on http:/
 ```
 
 
-**Git tag:** `ci-smoke-test-start`
+**Git tag:** [ci-smoke-test-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-smoke-test-start)
 
 **Up next:** [[Smoke tests]]
