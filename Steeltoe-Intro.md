@@ -1,4 +1,4 @@
-Steeltoe is an [open-source project](https://github.com/SteeltoeOSS) to help build cloud native apps that integrates with cloud foundry and spring cloud (which makes Netflix OSS more accessible to spring developers).
+Steeltoe is an [open-source project](https://github.com/SteeltoeOSS) to help build cloud native apps in .NET and ASP.NET. It provides services that integrate with Cloud Foundry and Spring Cloud. *([Spring Cloud](https://projects.spring.io/spring-cloud/) makes Netflix OSS more accessible to spring developers)*
 
 Services that simplify using Cloud Foundry services on .NET and ASP.NET projects:
 - Connectors (e.g. MySql, Redis, Postgres, RabbitMQ, OAuth, etc)
