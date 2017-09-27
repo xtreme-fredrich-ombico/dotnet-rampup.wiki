@@ -1,3 +1,4 @@
+**Git tag:** [dotnet-xunit-setup-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-xunit-setup-start)
 
 In this section, we'll be setting up our project to add tests and to be able to run tests from the command line.
 
@@ -84,7 +85,7 @@ xUnit.net Console Runner (64-bit .NET Core 4.6.00001.0)
 
 With this, we'll be able to run tests from the command line in our CI environment.
 
-**Git tag:** `dotnet-rest-api-start`
+**Git tag:** [dotnet-rest-api-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-rest-api-start)
 
 **Up Next:** [[Creating a RESTful API]]
 
