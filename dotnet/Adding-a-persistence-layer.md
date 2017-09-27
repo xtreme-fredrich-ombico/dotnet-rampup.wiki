@@ -1,4 +1,4 @@
-**Git initial tag:** `dotnet-mysql-start`
+**Git initial tag:** [dotnet-mysql-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-mysql-start)
 
 In this section we'll integrate mysql with the app. 
 
@@ -130,6 +130,6 @@ A `Environment` field now exists. It is populated in the `Configure()` and utili
 
 This works for now, but we'd rather not hardcode these parameters in. That would make it difficult to change at runtime. Fortunately there's a way around this. Let's take a look at configuration next.
 
-**Git tag:** `dotnet-config-start`
+**Git tag:** [dotnet-config-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-config-start)
 
 **Up next:** [[Configuring your app]]
