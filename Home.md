@@ -25,7 +25,7 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 
 ### Steeltoe
 [[Steeltoe Intro]]  
-[[Steeltoe Config]]  
+[[CF Configuration]]  
 Configuration Server  
 Service Discovery  
 Service Connectors
