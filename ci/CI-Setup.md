@@ -1,4 +1,4 @@
-**Git initial tag:** `ci-build-test-start`
+**Git initial tag:** [ci-build-test-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-build-test-start)
 
 In this section, we'll make a Concourse pipeline to test our app. If you have not deployed Concourse locally to  http://192.168.100.4:8080, follow the instructions on [[Deploy Concourse]].
 
@@ -84,6 +84,6 @@ This creates a pipeline called `pipeline` using the configuration at `ci/pipelin
 
 Next up, we'll look into deploying this on Cloud Foundry.
 
-**Git tag:**  `ci-deploy-cf-start`
+**Git tag:**  [ci-deploy-cf-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-deploy-cf-start)
 
 **Up next:** [[CF Deployment]]
