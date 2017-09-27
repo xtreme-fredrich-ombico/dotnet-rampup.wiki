@@ -25,6 +25,6 @@ This makes `fly` executable, accessible anywhere, and configures it to target ou
 
 **Up next:** [[PCF Dev]]
 
-#### References  
+**References**  
 [Bosh docs](http://bosh.io/)  
 [Concourse docs](https://concourse.ci/)  
