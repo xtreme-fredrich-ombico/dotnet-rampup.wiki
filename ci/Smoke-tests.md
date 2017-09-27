@@ -145,6 +145,6 @@ Update the pipeline and push up the code.
 
 ####
 
-**Git tag:**
+**Git tag:** `ci-blue-green-deployment-start`
 
-**Up next:**
+**Up next:** [[Blue-Green Deployment]]
