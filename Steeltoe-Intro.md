@@ -1,6 +1,6 @@
 Steeltoe is an [open-source project](https://github.com/SteeltoeOSS) to help build cloud native apps that integrates with cloud foundry and spring cloud (which makes Netflix OSS more accessible to spring developers).
 
-Services that simplify using .NET and ASP.NET on Cloud Foundry:
+Services that simplify using Cloud Foundry services on .NET and ASP.NET projects:
 - Connectors (e.g. MySql, Redis, Postgres, RabbitMQ, OAuth, etc)
 - Configuration providers
 - Security providers (OAuth SSO, JWT, Redis Key Ring Storage, etc.)
@@ -11,3 +11,10 @@ Services that enable .NET and ASP.NET developers to leverage Spring Cloud:
 - Service Discovery client
 - Hystrix Circuit Breaker
 - Management endpoints
+
+In the following pages we'll show how to integrate some of these services.
+
+**Up next:** [[Steeltoe Config]]
+
+**Resources**  
+[Steeltoe](https://steeltoe.io/)
