@@ -1,4 +1,4 @@
-**Git initial tag:** `dotnet-config-start`
+**Git initial tag:** [dotnet-config-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-config-start)
 
 In this section, we'll configure our app so that the credentials are no longer hard-coded into the app. Recall in the previous section that the credentials to mysql are hardcoded into `Startup.cs`. However, the app is able to read configurations from `appsettings.json` and `appsettings.{EnvironmentName}.json`, as well as environment variables.
 
@@ -46,6 +46,6 @@ MySql.Data.MySqlClient.MySqlException (0x80004005): Access denied for user 'test
 
 The use of environment variables to overwrite `appsettings.json` will be how we'll configure our app for the cloud.
 
-**Git tag:** `ci-build-test-start`
+**Git tag:** [ci-build-test-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-build-test-start)
 
 **Up next:** [[CI Setup]]
