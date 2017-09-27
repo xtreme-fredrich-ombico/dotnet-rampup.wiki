@@ -1,3 +1,5 @@
+**Git initial tag:** [steeltoe-config-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-config-start)
+
 One of the tools **Steeltoe** provides is the **Steeltoe.Extensions.Configuration.CloudFoundry** package, which we used in [[Connect to a DB on CF]]. This package makes the Cloud Foundry environment variables `VCAP_APPLICATION`, `VCAP_SERVICES` and `CF_*` accessible to our .NET app.
 
 - `VCAP_SERVICES` - provides external services (DB, Caches, etc)
@@ -131,6 +133,8 @@ We've made a `/api/info` endpoint that displays returns the `VCAP_APPLICATION.ap
     "hostname": "mysql-broker.local.pcfdev.io"
 }
 ```
+
+**Git tag:** [steeltoe-config-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-config-end)
 
 **References**  
 [Cloud Foundry Environment Variables](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html)  
