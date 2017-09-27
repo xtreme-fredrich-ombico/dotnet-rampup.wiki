@@ -48,6 +48,6 @@ fly -t ci trigger-job --job=pipeline/test
 
 As you monitor the output of `watch` this time, the app will continue to return the an HTTP 200 with the array of notes.
 
-**Git tag:** [steeltoe-intro](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-intro)
+**Git tag:** [steeltoe-config-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-config-start)
 
 **Up next:** [[Steeltoe Intro]]
