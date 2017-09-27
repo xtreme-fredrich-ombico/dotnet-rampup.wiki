@@ -1,4 +1,4 @@
-**Git initial tag:** `dotnet-in-memory-db-start`
+**Git initial tag:** [dotnet-in-memory-db-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-in-memory-db-start)
 
 ### Setting up the NotesService
 In this section, we'll make use of an in-memory database to store our notes. 
@@ -251,7 +251,7 @@ Location: http://localhost:5000/api/Notes/2
 
 The in-memory database is pretty useful, but we'll lose our data if the hosted app shuts down. Let's take a look at adding a persistent storage.
 
-**Git tag:** `dotnet-mysql-start`
+**Git tag:** [dotnet-mysql-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-mysql-start)
 
 **Up next:** [[Adding a persistence layer]]
 
