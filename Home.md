@@ -24,7 +24,7 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[Blue-Green Deployment]]  
 
 ### Steeltoe
-Introduction  
+[[Steeltoe Intro]]  
 Configuration  
 Configuration Server  
 Service Discovery  
