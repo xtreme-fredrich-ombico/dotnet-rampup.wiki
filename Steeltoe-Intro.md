@@ -14,7 +14,7 @@ Services that enable .NET and ASP.NET developers to leverage Spring Cloud:
 
 In the following pages we'll show how to integrate some of these services.
 
-**Up next:** [[Steeltoe Config]]
+**Up next:** [[CF Configuration]]
 
 **Resources**  
 [Steeltoe](https://steeltoe.io/)
