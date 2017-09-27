@@ -1,4 +1,4 @@
-**Git initial tag:** `ci-smoke-test-start`
+**Git initial tag:** [ci-smoke-test-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-smoke-test-start)
 
 In this section, we'll add smoke tests to run against our deployed app.
 
@@ -145,6 +145,6 @@ Update the pipeline and push up the code.
 
 ####
 
-**Git tag:** `ci-blue-green-deployment-start`
+**Git tag:** [ci-blue-green-deployment-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-blue-green-deployment-start)
 
 **Up next:** [[Blue-Green Deployment]]
