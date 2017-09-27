@@ -19,8 +19,11 @@ Longer sections of code, or command line statements will be in this way.
 
 **Boldface text** will refer to important notes, section headers, and UI elements on your screen (e.g. buttons).
 
-A **Git initial tag:** [dotnet-xunit-setup-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-xunit-setup-start) appearing on the top of the page indicates a git tag for the project prior to the start of the tutorial on the current page.
+A git tag link appearing on the top the page will show the project prior to the start of the tutorial:  
+**Git initial tag:** [dotnet-xunit-setup-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-xunit-setup-start) 
 
-A **Git tag:** [dotnet-rest-api-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-rest-api-start) appearing on the bottom of the page indicates a git tag for the project after completing the tutorial on the current page. It is the same tag as the initial tag on the next page.
+
+A git tag link appearing on the bottom of the page will show the state of the project at the end of the project:  
+**Git tag:** [dotnet-rest-api-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-rest-api-start) 
 
 **Up next:** [[.NET-SDK-and-dotnet-cli]] to visit the next page in the tutorial.
