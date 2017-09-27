@@ -1,4 +1,4 @@
-**Git tag:** `ci-blue-green-deployment-start`
+**Git tag:** [ci-blue-green-deployment-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/ci-blue-green-deployment-start)
 
 When backend apps need to be upgraded, it would be disadvantageous for the server to be unavailable during this time. Users would be unable to access the app, which leads to less traffic and frustration for the website and the company. However there are ways around this, with the idea of zero downtime deployment. One such method is [Blue-Green Deployment](https://docs.pivotal.io/pivotalcf/1-12/devguide/deploy-apps/blue-green.html).
 
