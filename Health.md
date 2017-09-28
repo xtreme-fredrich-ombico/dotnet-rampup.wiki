@@ -81,5 +81,8 @@ Re-run and observe the response:
 ```
 A `Server Details` key has been added as specified by the `Id` field of `CustomHealthContributor`. It has a `time` field, as per `health.Details.Add`. You could modify this to test the SQL server or other connected endpoints.
 
+**Git tag, only health endpoint:** [steeltoe-health-only-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-health-only-end)  
+**Git tag, all endpoints:** [steeltoe-health-all-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-health-all-end)
+
 **Resources**  
 [Steeltoe Health Management](https://steeltoe.io/docs/steeltoe-management/#1-2-3-health)  
