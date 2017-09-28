@@ -46,7 +46,6 @@ Circuit Breaker
 - [[Info]]  
 - [[Loggers]]  
 - [[Tracing]]  
-- [[Cloud Foundry]]  
 
 ### External Resources
 [The Twelve-Factor App](https://12factor.net/)
