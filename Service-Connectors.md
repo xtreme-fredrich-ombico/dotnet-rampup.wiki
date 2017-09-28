@@ -1,4 +1,4 @@
-**Service Connectors** make it easier to integrate services by hiding the specifics of such APIs from the client. Connectors ca encapsulate both the generic and specific details of communicating to a service. **Steeltoe** provides a number of Service Connectors to make it easier for your app to integrate with the services available on **Cloud Foundry** marketplace. 
+**Service Connectors** make it easier to integrate services by hiding the specifics of such APIs from the client. Connectors can encapsulate both the generic and specific details of communicating to a service. **Steeltoe** provides a number of Service Connectors to make it easier for your app to integrate with the services available on **Cloud Foundry** marketplace. 
 
 - [[MySql]]
 
