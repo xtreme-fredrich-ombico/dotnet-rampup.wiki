@@ -28,8 +28,8 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[CF Configuration]]  
 Configuration Server  
 Service Discovery  
-Service Connectors
-- MySQL
+[[Service Connectors]]
+- [[MySQL]]
 - Postgres
 - RabbitMQ
 - Redis
