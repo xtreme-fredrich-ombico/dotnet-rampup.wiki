@@ -87,4 +87,4 @@ A `Server Details` key has been added as specified by the `Id` field of `CustomH
 **Git tag, all endpoints:** [steeltoe-health-all-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-health-all-end)
 
 **Resources**  
-[Steeltoe Health Management](https://steeltoe.io/docs/steeltoe-management/#1-2-3-health)  
+[Steeltoe Management - Health](https://steeltoe.io/docs/steeltoe-management/#1-2-3-health)  
