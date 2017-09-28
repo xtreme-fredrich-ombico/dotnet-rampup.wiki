@@ -59,7 +59,7 @@ The server is already `localhost` by default. The full list of options are liste
 
 Verify the app runs with your local mysql database and push it up to the cloud. Your smoke tests should indicate whether the integration to `p-mysql` is successful.
 
-**Git tag:** 
+**Git tag:** [steeltoe-mysql-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-mysql-end)
 
 **Resources**
 [Steeltoe MySql Service Connector](https://steeltoe.io/docs/steeltoe-connectors/#1-0-mysql)
