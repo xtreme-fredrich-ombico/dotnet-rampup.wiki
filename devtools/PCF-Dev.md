@@ -42,6 +42,8 @@ Space:          pcfdev-space
 
 Take note of the user, password, api, org, and space as these will be used in a future tutorial.
 
+The web interface is available at https://apps.local.pcfdev.io/.
+
 **Up next:** [[Building your first app]]
 
 **References**  
