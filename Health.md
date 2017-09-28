@@ -17,7 +17,7 @@ The **Health** management endpoint can be used to check the health of your app.
     ```c#
     services.AddCloudFoundryActuators(Configuration);
     ```
-- in the `Configure method of `Startup.cs`, make use of the actuators:
+- in the `Configure` method of `Startup.cs`, make use of the actuators:
     ```c#
     app.UseCloudFoundryActuators();
     ```
