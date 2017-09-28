@@ -28,17 +28,17 @@ This wiki aims to ramp you up on .NET Core and Cloud Foundry Integration.
 [[CF Configuration]]  
 Configuration Server  
 Service Discovery  
-[[Service Connectors]]
-- [[MySQL]]
-- Postgres
-- RabbitMQ
-- Redis
-- OAuth
+[[Service Connectors]]  
+• [[MySQL]]  
+• Postgres  
+• RabbitMQ  
+• Redis  
+• OAuth  
 
 Security  
-- OAuth
-- JWT
-- Redis
+• OAuth  
+• JWT  
+• Redis  
 
 Circuit Breaker  
 
