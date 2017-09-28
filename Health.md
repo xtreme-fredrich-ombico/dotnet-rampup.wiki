@@ -26,15 +26,15 @@ The **Health** management endpoint can be used to check the health of your app.
 Go to http://localhost:5000/health, or replace localhost with your server
 
 The return value will look like:
-```
+```json
 {
-	"status": "UP",
-	"diskSpace": {
-		"total": 249779191808,
-		"free": 54181650432,
-		"threshold": 10485760,
-		"status": "UP"
-	}
+  "diskSpace": {
+    "free": 54181650432,
+    "status": "UP",
+    "threshold": 10485760,
+    "total": 249779191808
+  },
+  "status": "UP"
 }
 ```
 
@@ -67,16 +67,16 @@ services.AddSingleton<IHealthContributor, CustomHealthContributor>();
 Re-run and observe the response:
 ```json
 {
-	"status": "UP",
-	"serverDetails": {
-		"time": "2017-09-28T14:44:11.843755-04:00"
-	},
-	"diskSpace": {
-		"total": 249779191808,
-		"free": 54158221312,
-		"threshold": 10485760,
-		"status": "UP"
-	}
+  "diskSpace": {
+    "free": 54158221312,
+    "status": "UP",
+    "threshold": 10485760,
+    "total": 249779191808
+  },
+  "serverDetails": {
+    "time": "2017-09-28T14:44:11.843755-04:00"
+  },
+  "status": "UP"
 }
 ```
 A `Server Details` key has been added as specified by the `Id` field of `CustomHealthContributor`. It has a `time` field, as per `health.Details.Add`. You could modify this to test the SQL server or other connected endpoints.
