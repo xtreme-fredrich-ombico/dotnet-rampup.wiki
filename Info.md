@@ -73,6 +73,9 @@ Re-run and observe the response:
 }
 
 ```
+**Git tag, only info endpoint:** [steeltoe-info-only-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-info-only-end)  
+
+**Git tag, all endpoints:** [steeltoe-info-all-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-info-all-end)  
 
 **Resources**  
 [Steeltoe Mangement - Info](https://steeltoe.io/docs/steeltoe-management/#1-2-4-info)
