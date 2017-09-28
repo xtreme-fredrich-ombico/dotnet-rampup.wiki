@@ -61,5 +61,5 @@ Verify the app runs with your local mysql database and push it up to the cloud. 
 
 **Git tag:** [steeltoe-mysql-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-mysql-end)
 
-**Resources**
-[Steeltoe MySql Service Connector](https://steeltoe.io/docs/steeltoe-connectors/#1-0-mysql)
+**Resources**  
+[Steeltoe MySql Service Connector](https://steeltoe.io/docs/steeltoe-connectors/#1-0-mysql)  
