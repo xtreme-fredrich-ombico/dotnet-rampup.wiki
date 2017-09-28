@@ -136,6 +136,8 @@ We've made a `/api/info` endpoint that displays returns the `VCAP_APPLICATION.ap
 
 **Git tag:** [steeltoe-config-end](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/steeltoe-config-end)
 
+**Up next:** [[Service Connectors]]
+
 **References**  
 [Cloud Foundry Environment Variables](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html)  
 [Steeltoe Configuration](https://steeltoe.io/docs/steeltoe-configuration/)  
