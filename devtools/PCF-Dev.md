@@ -44,6 +44,22 @@ Take note of the user, password, api, org, and space as these will be used in a 
 
 The web interface is available at https://apps.local.pcfdev.io/.
 
+### PCF Dev stopped working?
+If typing `cf apps` gives you something like:
+```
+Getting apps in org pcfdev-org / space pcfdev-space as admin...
+FAILED
+Error performing request: Get https://api.local.pcfdev.io/v2/spaces/8e50d59b-5e3d-42f2-a842-60805a0f78c1/summary: dial tcp 192.168.11.11:443: connect: host is down
+TIP: If you are behind a firewall and require an HTTP proxy, verify the https_proxy environment variable is correctly set. Else, check your network connection.
+```
+
+Then it could be that VirtualBox may have shutdown or rebooted. This could happen when your computer goes to sleep. Run the following command to start it up again:
+```
+cf dev start
+```
+
+Your app should be back up without having to re-deploy.
+
 **Up next:** [[Building your first app]]
 
 **References**  
