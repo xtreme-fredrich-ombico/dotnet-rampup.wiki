@@ -29,7 +29,6 @@ If Concourse was previously available at http://192.168.100.4:8080 but now is un
 bosh create-env ~/concourse-lite.yml
 ```
 
-
 **Up next:** [[PCF Dev]]
 
 **References**  
