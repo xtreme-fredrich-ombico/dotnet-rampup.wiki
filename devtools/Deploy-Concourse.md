@@ -34,4 +34,5 @@ bosh create-env ~/concourse-lite.yml
 
 **References**  
 [Bosh docs](http://bosh.io/)  
+[Bosh tips](https://bosh.io/docs/bosh-lite#tips)  
 [Concourse docs](https://concourse.ci/)  
