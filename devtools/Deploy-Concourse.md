@@ -23,6 +23,13 @@ fly -t ci login -c http://192.168.100.4:8080
 ```
 This makes `fly` executable, accessible anywhere, and configures it to target our local concourse instance.
 
+### Concourse stopped working?
+If Concourse was previously available at http://192.168.100.4:8080 but now is unavailable, then the VirtualBox VM may have shutdown or rebooted. This could happen when your computer goes to sleep. Open the `concourse-lite-state.json` file which should be in the `~/` folder, next to `concourse-lite.json`. Remove the `current_manifest_sha` line. Then recreate the environment:
+```
+bosh create-env ~/concourse-lite.yml
+```
+
+
 **Up next:** [[PCF Dev]]
 
 **References**  
