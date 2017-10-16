@@ -31,7 +31,7 @@ public void Test1()
 }
 ```
 
-Run the test and verify it succeeds.
+Run the test by right clicking on NotesApp.Tests and click "Run Unit Tests". Verify that it succeeds.
 
 Now let's try it from the command line. This is important since we won't be using the IDE to run the tests when we're in the ci environment. 
 
