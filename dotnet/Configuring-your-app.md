@@ -36,7 +36,7 @@ Run the app and verify it still connects to your mysql instance.
 Now, open a terminal and enter the following:
 ```
 cd ~/RiderProjects/dotnet-rampup/NotesApp
-DB_USER="test1234"; dotnet run
+DB_USER="test1234" dotnet run
 ```
 
 This will start the app but uses `DB_USER` as `test1234`. Given that the expected user is not `test1234`, the app will not be able to talk to your mysql database. Make a call to http://localhost:5000/api/notes and see the error:
