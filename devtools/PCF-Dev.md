@@ -1,4 +1,4 @@
-We will install PCF Dev locally to simulate the PCF environment. Prior to this, you must have [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and the CF CLI (https://github.com/cloudfoundry/cli) installed. You will need to setup a free account on the Pivotal Network as you download PCF Dev from [here](https://network.pivotal.io/products/pcfdev). Follow the instructions [here](https://docs.pivotal.io/pcf-dev/install-osx.html) to install it on OSX.
+We will install PCF Dev locally to simulate the PCF environment. Prior to this, you must have [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and the [CF CLI](https://github.com/cloudfoundry/cli) installed. You will need to setup a free account on the Pivotal Network as you download PCF Dev from [here](https://network.pivotal.io/products/pcfdev). Follow the instructions [here](https://docs.pivotal.io/pcf-dev/install-osx.html) to install it on OSX.
 
 Once downloaded, follow the instructions below (your version might be different):
 ```
