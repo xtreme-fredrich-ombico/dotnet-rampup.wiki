@@ -1,7 +1,7 @@
 In this section, we'll describe how to start your first app using Rider. We'll be building a Notes RESTful API where a multiple users can add and retrieve notes.
 
 <details>
-  <summary>Run <b>Rider EAP</b></summary>
+  <summary>Run <b>Rider</b></summary>
   <a href="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png">
     <img src="https://github.com/xtreme-fredrich-ombico/dotnet-rampup/wiki/dotnet/dotnet-intro-rider-welcome.png" />
   </a>
