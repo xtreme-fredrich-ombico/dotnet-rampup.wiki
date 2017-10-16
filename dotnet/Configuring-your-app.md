@@ -35,7 +35,7 @@ Run the app and verify it still connects to your mysql instance.
 
 Now, open a terminal and enter the following:
 ```
-cd ~/DriderProjects/dotnet-rampup/NotesApp
+cd ~/RiderProjects/dotnet-rampup/NotesApp
 DB_USER="test1234"; dotnet run
 ```
 
