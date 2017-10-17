@@ -62,6 +62,20 @@ Test execution time: 1.3465 Seconds
 
 With this, we'll be able to run tests from the command line in our CI environment.
 
+**Having Problems?**
+
+On some versions of xunit you may receive this error when using `dotnet test`:
+```
+No test is available in /Users/<user>/RiderProjects/dotnet-rampup/NotesApp.Tests/bin/Debug/netcoreapp2.0/NotesApp.Tests.dll. 
+Make sure that test discoverer & executors are registered and platform & framework version settings are appropriate and try again.
+```
+
+If this happens you may want to update your xunit and xunit.runner.visualstudio dependencies like this in the NoteApp.Tests.csproj:
+```
+  <PackageReference Include="xunit" Version="2.3.0-beta4-build3742" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="2.3.0-beta4-build3742" />
+```
+
 **Git tag:** [dotnet-rest-api-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-rest-api-start)
 
 **Up Next:** [[Creating a RESTful API]]
