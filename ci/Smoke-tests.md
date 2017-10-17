@@ -130,7 +130,7 @@ run:
   - |
     cd repo/NotesApp.SmokeTests # <-- New!
     dotnet restore
-    dotnet xunit
+    dotnet test
 
 ```
 
