@@ -40,47 +40,24 @@ cd ~/RiderProjects/dotnet-rampup/NotesApp.Tests
 dotnet test
 ```
 
-You should see an error:
-```
-No test is available in /Users/<user>/RiderProjects/dotnet-rampup/NotesApp.Tests/bin/Debug/netcoreapp2.0/NotesApp.Tests.dll. 
-Make sure that test discoverer & executors are registered and platform & framework version settings are appropriate and try again.
-```
-
-There's some work to be done to get xUnit, the test framework, working with .NET Core 2.0 from the command line.
-
-First go back to the IDE and open the `NotesApp.Tests.csproj` file. In the `<ItemGroup>` section, update the `Version` for `xunit` and `xunit.runner.visualstudio` to `2.3.0-beta4-build3742`. Also add this in the same section:
-```xml
-<DotNetCliToolReference Include="dotnet-xunit" Version="2.3.0-beta4-build3742" />
-```
-
-Your `ItemGroup` should look something like:
-```xml
-<ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="15.3.0-preview-20170628-02" />
-    <PackageReference Include="xunit" Version="2.3.0-beta4-build3742" />
-    <PackageReference Include="xunit.runner.visualstudio" Version="2.3.0-beta4-build3742" />
-    <DotNetCliToolReference Include="dotnet-xunit" Version="2.3.0-beta4-build3742" />
-</ItemGroup>
-```
-
-This changes the dependency versions we're using and adds a cli tool to `dotnet`. Run the test from the IDE to verify it still passes. Then in the command line, run:
-```
-dotnet xunit
-```
-
 You should see something like:
 ```
-Detecting target frameworks in NotesApp.Tests.csproj...
-Building for framework netcoreapp2.0...
-  NotesApp.Tests -> /Users/pivotal/RiderProjects/dotnet-rampup/NotesApp.Tests/bin/Debug/netcoreapp2.0/NotesApp.Tests.dll
-Running .NET Core tests for framework netcoreapp2.0...
-xUnit.net Console Runner (64-bit .NET Core 4.6.00001.0)
-  Discovering: NotesApp.Tests
-  Discovered:  NotesApp.Tests
-  Starting:    NotesApp.Tests
-  Finished:    NotesApp.Tests
-=== TEST EXECUTION SUMMARY ===
-   NotesApp.Tests  Total: 1, Errors: 0, Failed: 0, Skipped: 0, Time: 0.131s
+Build started, please wait...
+Build completed.
+
+Test run for /Users/pivotal/workspace/dotnet-rampup/NotesApp.Tests/bin/Debug/netcoreapp2.0/NotesApp.Tests.dll(.NETCoreApp,Version=v2.0)
+Microsoft (R) Test Execution Command Line Tool Version 15.3.0-preview-20170628-02
+Copyright (c) Microsoft Corporation.  All rights reserved.
+
+Starting test execution, please wait...
+[xUnit.net 00:00:00.3932200]   Discovering: NotesApp.Tests
+[xUnit.net 00:00:00.4672170]   Discovered:  NotesApp.Tests
+[xUnit.net 00:00:00.4757700]   Starting:    NotesApp.Tests
+[xUnit.net 00:00:00.6048070]   Finished:    NotesApp.Tests
+
+Total tests: 1. Passed: 1. Failed: 0. Skipped: 0.
+Test Run Successful.
+Test execution time: 1.3465 Seconds
 ```
 
 With this, we'll be able to run tests from the command line in our CI environment.
