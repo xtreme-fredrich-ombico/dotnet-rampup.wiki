@@ -41,7 +41,7 @@ run:
   - |
     cd repo/NotesApp.Tests
     dotnet restore
-    dotnet xunit
+    dotnet test
 ```
 The task runs on a microsoft/dotnet docker image where it goes the tests directory, restores the dependencies, and runs tests.
 
