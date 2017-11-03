@@ -80,6 +80,8 @@ This creates a pipeline called `pipeline` using the configuration at `ci/pipelin
   </a>
 </details>
 
+You can alternatively have the credentials pulled from your private key file by following the instructions [here](https://concourse.ci/fly-set-pipeline.html).
+
 ####
 
 Next up, we'll look into deploying this on Cloud Foundry.
