@@ -72,8 +72,8 @@ Make sure that test discoverer & executors are registered and platform & framewo
 
 If this happens you may want to update your xunit and xunit.runner.visualstudio dependencies like this in the NoteApp.Tests.csproj:
 ```
-  <PackageReference Include="xunit" Version="2.3.0-beta4-build3742" />
-  <PackageReference Include="xunit.runner.visualstudio" Version="2.3.0-beta4-build3742" />
+  <PackageReference Include="xunit" Version="2.3.1" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="2.3.1" />
 ```
 
 **Git tag:** [dotnet-rest-api-start](https://github.com/xtreme-fredrich-ombico/dotnet-rampup/tree/dotnet-rest-api-start)
