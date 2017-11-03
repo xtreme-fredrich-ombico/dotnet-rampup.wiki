@@ -10,7 +10,7 @@ In the `NotesApp.Tests` project, add a `Controllers` directory to mirror the mai
 
 We're going to make use of the `TestServer` class, a part of the **Microsoft.AspNetCore.TestHost** framework. This is not part of the original **Microsoft.NET.Test.Sdk** framework that comes from the auto-generated package. As such, we'll need to add it as a dependency.
 
-Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equivalent to MavenCentral, JCenter, npm, etc). The IDE has a built in NuGet browser where you can search and add NuGet packages to the project. Navigate to **View -> Tool Windows -> NuGet**. It also appears on the bottom of your screen in between **TODO** and **Unit Tests**
+Dependencies in .NET are hosted on [NuGet](https://www.nuget.org/) (The .NET equivalent to MavenCentral, JCenter, npm, etc). The IDE has a built in NuGet browser where you can search and add NuGet packages to the project. Navigate to **View -> Tool Windows -> NuGet**. Alternatively, you can **right-click** on a project or solution and click **Manage NuGet Packages**. It also appears on the bottom of your screen in between **TODO** and **Unit Tests**
 
 <details>
   <summary>Open it and search for <b>Microsoft.AspNetCore.TestHost</b> and add it to the <b>NotesApp.Tests</b> project. </summary>
